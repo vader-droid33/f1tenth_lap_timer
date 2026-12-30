@@ -1,14 +1,12 @@
 # f1tenth_lap_timer
 
-Detect lap completions and record lap times from TUM trajectory files. Works with any SLAM algorithm output or MoCap ground truth  no ROS2 required.
+[![CI](https://github.com/vader-droid33/f1tenth_lap_timer/actions/workflows/ci.yml/badge.svg)](https://github.com/vader-droid33/f1tenth_lap_timer/actions/workflows/ci.yml)
 
-![Layout 01  Hairpins](examples/layout_01_medium_run_01.png)
+Detect lap completions and record lap times from TUM trajectory files. Works with any SLAM algorithm output or MoCap ground truth, no ROS2 required.
 
-![Layout 00  Oval](examples/layout_00_slow_run_01.png)
+![Example 1: Layout 01 Hairpins](examples/example_lap_detection.png)
 
-![Example 1  Layout 01 Hairpins](examples/example_lap_detection.png)
-
-![Example 2  Layout 00 Oval](examples/example2_lap_detection.png)
+![Example 2: Layout 00 Oval](examples/example2_lap_detection.png)
 
 ## Features
 

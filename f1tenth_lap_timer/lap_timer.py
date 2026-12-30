@@ -49,7 +49,7 @@ def detect_finish_line(xyz, timestamps, finish_point, radius=0.3, min_lap_time=5
     # Distance from finish line at each timestep
     dists = np.linalg.norm(xy - finish_point, axis=1)
 
-    # Find crossings � transitions from outside to inside the finish zone
+    # Find crossings: transitions from outside to inside the finish zone
     inside = dists < radius
     crossings = []
 
@@ -143,7 +143,7 @@ def print_results(laps, stats, finish_point, radius, source_file):
     print("  F1TENTH Lap Timer")
     print(sep)
     print(f"  File:         {source_file}")
-    print(f"  Finish line:  ({finish_point[0]:.3f}, {finish_point[1]:.3f}) � {radius}m")
+    print(f"  Finish line:  ({finish_point[0]:.3f}, {finish_point[1]:.3f}) ± {radius}m")
     print(f"  Total poses:  {stats['num_poses']:,}")
     print(f"  Total time:   {stats['total_time']:.1f}s")
     print(f"  Total dist:   {stats['total_distance']:.2f}m")
@@ -270,7 +270,7 @@ def plot_laps(xyz, timestamps, laps, finish_point, radius, title=None):
 
 def main():
     parser = argparse.ArgumentParser(
-        description='f1tenth_lap_timer � Detect laps from TUM trajectory files',
+        description='f1tenth_lap_timer: Detect laps from TUM trajectory files',
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
